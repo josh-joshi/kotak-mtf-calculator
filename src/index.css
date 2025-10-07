@@ -1,0 +1,22 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root{
+  --kotak-red: #d60000;
+  --kotak-gray: #6b7280;
+  --kotak-green: #0ea400;
+}
+body {
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+body {
+  background: #f0f2f5; /* slightly darker background */
+}
+
+.value-box { background: #fff; border: 1px solid #eee; border-radius: 12px; padding: 12px; }
+.kotak-badge { background: white; color: var(--kotak-red); border: 2px solid var(--kotak-red); }
+.kotak-strong { color: var(--kotak-red); font-weight: 700; }
+
